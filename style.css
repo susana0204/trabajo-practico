@@ -52,13 +52,14 @@ header div {
     font-family: inherit;
     border: 1px solid transparent;
     border-radius: 9999px;
-    transition: 3.s ease;
+    transition: 3.ms ease;
 }
 
 
-.buttonprincipal :hover {
-
-    background-color: transparent;
+.buttonprincipal:hover {
+    border: white 1px solid;
+    background-color: #0050c3;
+    color: white;
 }
 
 #seccion-ancho-completo-primary {
@@ -122,6 +123,11 @@ button {
     border: none;
 }
 
+button:hover {
+    border: #0050c3 1px solid;
+    background-color: transparent;
+    color: #0050c3;
+}
 
 
 
@@ -256,6 +262,12 @@ button {
     background-color: #0050c3;
     color: white;
     margin-top: 70px;
+
+}
+#razones .buttonprincipal:hover{
+    border: #0050c3 1px solid;
+   background-color: transparent;
+   color: #0050c3;
 }
 
 
@@ -270,21 +282,42 @@ button {
     gap: 40px;
 }
 
+
+
 #seccion-4 h2 {
     font-size: 30px;
     color: white;
-
-    padding: 50px;
+    padding: 40px;
 
 }
 
-#seccion-4 div {
-    max-width: 300px;
+.botones {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 200px;
+    padding: 40px;
+
+}
+
+
+.botones button {
+    width: 50px;
+    height: 50px;
+}
+
+.tarjeta {
+    display: flex;
+    gap: 20px;
+}
+
+.tarjeta div {
     border-radius: 10px;
     border: none;
     display: flex;
     flex-direction: column;
-    padding: 30px;
+    padding: 50px;
     margin-bottom: 10px;
     background-color: white;
     font-weight: normal;
@@ -297,6 +330,9 @@ button {
 
 #seccion-4.nombre {
     font-size: medium;
+    color: #1770ed;
+    font-weight: 200;
+    font-size: small;
 }
 
 .comilla {
@@ -316,11 +352,6 @@ button {
 }
 
 
-.nombre {
-    color: #1770ed;
-    font-weight: 200;
-    font-size: small;
-}
 
 
 #seccion-5 {
@@ -406,14 +437,21 @@ button {
     margin-bottom: 60px;
 }
 
-#seccion-6 .buttonprincipal {
+#seccion-6  .buttonprincipal{
     border-radius: 50px;
     border: 1px solid;
     background-color: #0050c3;
     padding: 1;
     color: white;
     align-items: flex-start;
+    transition: 3.ms ease;
 
+}
+
+#seccion-6  .buttonprincipal:hover {
+    border: #0050c3 1px solid;
+    background-color: white;
+    color: #0050c3;
 }
 
 
@@ -486,6 +524,5 @@ footer {
     font-size: small;
 
 }
-#informacion  div a {
-    gap: 10px;
-}
+
+
